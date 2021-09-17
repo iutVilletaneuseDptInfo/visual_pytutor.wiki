@@ -14,8 +14,8 @@ Cliquez sur un bouton d'une cellule vous renvoie vers [python tutor](http://pyth
 
 ![view-params](img/view-params.png)
 On peut changer le comportement de l’extension selon les choix de l’utilisateur.
-- **checbox** : Si cette case est cochée, le bouton "Python Tutor" est affiché dans le menu de la barre d'outils
-- **checbox** : Permet d'ajouter le bouton d'une cellule par défaut.
+- **Première checkbox** : Si cette case est cochée, le bouton "Python Tutor" est affiché dans le menu de la barre d'outils
+- **Deuxième checkbox** : Permet d'ajouter le bouton d'une cellule par défaut.
 - **input text** : Choisissez le serveur sur lequel le code est affiché, par défaut, nous utilisons un tuteur python en ligne. Si vous avez pytutor localement, entrez la valeur "http://localhost:8003/".
 
  #### [Voir les exemples](https://github.com/kandjiabdou/visual_pytutor/tree/master/Exemple)
